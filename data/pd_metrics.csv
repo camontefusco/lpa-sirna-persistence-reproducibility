@@ -1,0 +1,9 @@
+drug,trial_id,dose_mg,summary_statistic,n_timepoints,emax_reduction,t50_days,t80_days,t90_days,auec_reduction_days,right_censored,persistence_estimable
+lepodisiran,NCT04914546,12,median,17,59.0,197.0,,,13074.5,no,yes
+lepodisiran,NCT04914546,304,median,19,96.0,337.0,281.0,225.0,29651.0,yes,yes
+lepodisiran,NCT04914546,32,median,19,76.0,253.0,,,18988.5,no,yes
+lepodisiran,NCT04914546,4,median,14,41.0,,,,4668.7,no,yes
+lepodisiran,NCT04914546,608,median,19,97.0,337.0,337.0,337.0,31690.0,yes,yes
+lepodisiran,NCT04914546,96,median,19,90.0,337.0,169.0,57.0,25289.5,yes,yes
+zerlasiran,NCT04606602,300,median,10,96.0,270.0,90.0,60.0,23141.0,no,yes
+zerlasiran,NCT04606602,600,median,10,98.0,150.0,150.0,90.0,22955.0,no,yes

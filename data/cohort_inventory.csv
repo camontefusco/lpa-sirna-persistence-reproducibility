@@ -1,0 +1,5 @@
+drug,development_code,trial_id,publication,doi,pmid,design,route,follow_up_days,data_status,notes
+olpasiran,AMG 890,NCT03626662,Nature Medicine 2022,10.1038/s41591-021-01634-w,35027752,single ascending dose,SC,225,identified,"Primary single-dose source; 79 participants; doses 3, 9, 30, 75, 225 mg. Separate Japanese/non-Japanese phase 1 study NCT04987320"
+olpasiran,AMG 890,NCT04987320,Clinical Therapeutics 2022,10.1016/j.clinthera.2022.07.008,35963802,single ascending dose,SC,225,figure_digitized_first_pass,"Sohn et al. Figure 3; five cohorts; mean percent change; days 15-225; independent second extraction pending"
+lepodisiran,LY3819469,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,37952254,single ascending dose,SC,336,extracted_all_doses,"Primary single-dose source; Supplement 3 eTable 4 extracted for 4, 12, 32, 96, 304, and 608 mg"
+zerlasiran,SLN360,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,,single ascending and multiple dose,SC,365,identified,"Use single-dose cohort as primary; supplement includes extended follow-up table; registry/EudraCT 2020-002471-35"

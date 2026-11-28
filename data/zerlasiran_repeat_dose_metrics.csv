@@ -1,0 +1,4 @@
+drug,trial_id,dose_regimen,total_nominal_dose_mg,emax_reduction,t50_interpolated_days,t80_interpolated_days,t90_interpolated_days,t50_right_censored,t80_right_censored,t90_right_censored,reduction_at_day201
+zerlasiran,NCT04606602,200 mg Q4W x2,400.0,97.0,,125.0,100.0,yes,no,no,60.0
+zerlasiran,NCT04606602,300 mg Q8W x2,600.0,98.0,,,,yes,yes,yes,90.0
+zerlasiran,NCT04606602,450 mg Q8W x2,900.0,99.0,,,194.0,yes,yes,no,89.0

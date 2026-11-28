@@ -1,0 +1,21 @@
+drug,trial_id,dose_mg,time_days,n,baseline_median_nmoll,median_lpa_nmoll,percent_change,percent_remaining,summary_statistic,error_type,error_low,error_high,source_file,source_table,page,notes
+zerlasiran,NCT04606602,300,7,6,285,121,-52,48,median,IQR,-62,-44,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,300,14,6,285,48,-81,19,median,IQR,-88,-75,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,300,30,6,285,18,-95,5,median,IQR,-97,-91,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,300,60,6,285,14,-96,4,median,IQR,-98,-82,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,300,90,6,285,35,-87,13,median,IQR,-96,-66,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,300,150,6,285,86,-71,29,median,IQR,-87,-48,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Day 150 before post-day-150 attrition
+zerlasiran,NCT04606602,300,210,5,285,160,-51,49,median,IQR,-73,-20,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=5
+zerlasiran,NCT04606602,300,270,5,285,178,-59,41,median,IQR,-60,-39,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=5
+zerlasiran,NCT04606602,300,330,5,285,213,-35,65,median,IQR,-63,-6,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=5
+zerlasiran,NCT04606602,300,365,5,285,236,-30,70,median,IQR,-51,-18,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=5
+zerlasiran,NCT04606602,600,7,6,231,115,-48,52,median,IQR,-54,-45,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,14,6,231,42,-78,22,median,IQR,-83,-76,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,30,6,231,10,-95,5,median,IQR,-96,-94,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,60,6,231,6,-98,2,median,IQR,-98,-97,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,90,6,231,17,-95,5,median,IQR,-97,-91,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,150,6,231,49,-81,19,median,IQR,-92,-67,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,Extended single-dose cohort
+zerlasiran,NCT04606602,600,210,6,231,135,-45,55,median,IQR,-72,-42,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=6
+zerlasiran,NCT04606602,600,270,6,231,148,-46,54,median,IQR,-50,-31,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=6
+zerlasiran,NCT04606602,600,330,6,231,144,-35,65,median,IQR,-43,-12,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=6
+zerlasiran,NCT04606602,600,365,6,231,155,-29,71,median,IQR,-39,-7,joi240041supp3_prod_1714681228.3283.pdf,eTable 2,4,After day 150 n=6

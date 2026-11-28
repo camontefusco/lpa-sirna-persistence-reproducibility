@@ -1,0 +1,14 @@
+drug,trial_id,dose_mg,population,summary_statistic,evidence_type,window_start_day,window_end_day,coverage_status,first_observed_day,last_observed_day,interpolated_start,interpolated_end,auec_day15_225_percent_days,mean_reduction_day15_225_pct,figure_reading_tolerance_auec_percent_days
+lepodisiran,NCT04914546,4,,median,supplement_table,15,225,insufficient_follow_up,2.0,197.0,,,,,
+lepodisiran,NCT04914546,12,,median,supplement_table,15,225,complete_window,2.0,281.0,no,no,10724.0,51.1,
+lepodisiran,NCT04914546,32,,median,supplement_table,15,225,complete_window,2.0,337.0,no,no,14290.5,68.0,
+lepodisiran,NCT04914546,96,,median,supplement_table,15,225,complete_window,2.0,337.0,no,no,17591.0,83.8,
+lepodisiran,NCT04914546,304,,median,supplement_table,15,225,complete_window,2.0,337.0,no,no,19701.5,93.8,
+lepodisiran,NCT04914546,608,,median,supplement_table,15,225,complete_window,2.0,337.0,no,no,20296.5,96.7,
+olpasiran,NCT04987320,3,Japanese,mean,figure_digitized,15,225,complete_window,15.0,225.0,no,no,7521.5,35.8,630.0
+olpasiran,NCT04987320,9,Japanese,mean,figure_digitized,15,225,complete_window,15.0,225.0,no,no,13376.1,63.7,630.0
+olpasiran,NCT04987320,75,Japanese,mean,figure_digitized,15,225,complete_window,15.0,225.0,no,no,18075.8,86.1,868.0
+olpasiran,NCT04987320,75,non-Japanese,mean,figure_digitized,15,225,complete_window,15.0,225.0,no,no,18480.9,88.0,868.0
+olpasiran,NCT04987320,225,Japanese,mean,figure_digitized,15,225,complete_window,15.0,225.0,no,no,20127.7,95.8,686.0
+zerlasiran,NCT04606602,300,,median,supplement_table,15,225,complete_window,7.0,365.0,yes,yes,16116.6,76.7,
+zerlasiran,NCT04606602,600,,median,supplement_table,15,225,complete_window,7.0,365.0,yes,yes,16832.3,80.2,

@@ -1,0 +1,134 @@
+{
+  "assumption": "Each whole-percent source median varies independently within a closed +/-0.5 percentage-point interval. Boundary endpoints are conservative stresses, not assertions about tie-breaking.",
+  "scope": "Fixed published visit schedule; no sampling, attrition, assay or biological uncertainty quantified.",
+  "source_sha256": "9f622a2ddb98187873186ff3c5e6b901cb0a8ff0b61f74cba44059b1ac052c55",
+  "windows": [
+    {
+      "start_day": 15,
+      "end_day": 225,
+      "average_reduction_pct": {
+        "300": 76.74553571428571,
+        "600": 80.15401785714286
+      },
+      "difference_300_minus_600_pp": -3.408482142857153,
+      "rounding_difference_interval_pp": [
+        -4.408482142857153,
+        -2.408482142857153
+      ],
+      "ordering_can_reverse_under_rounding": false
+    },
+    {
+      "start_day": 7,
+      "end_day": 365,
+      "average_reduction_pct": {
+        "300": 64.63966480446928,
+        "600": 64.12011173184358
+      },
+      "difference_300_minus_600_pp": 0.5195530726256976,
+      "rounding_difference_interval_pp": [
+        -0.4804469273743024,
+        1.5195530726256976
+      ],
+      "ordering_can_reverse_under_rounding": true
+    },
+    {
+      "start_day": 225,
+      "end_day": 365,
+      "average_reduction_pct": {
+        "300": 46.267857142857146,
+        "600": 40.02232142857143
+      },
+      "difference_300_minus_600_pp": 6.245535714285715,
+      "rounding_difference_interval_pp": [
+        5.245535714285715,
+        7.245535714285715
+      ],
+      "ordering_can_reverse_under_rounding": false
+    }
+  ],
+  "crossings": [
+    {
+      "dose_mg": "300",
+      "threshold_pct": 50,
+      "nominal_day": 292.5,
+      "rounding_corner_range_day": [
+        291.25,
+        293.75
+      ],
+      "corner_scenarios": 1024
+    },
+    {
+      "dose_mg": "300",
+      "threshold_pct": 80,
+      "nominal_day": 116.25,
+      "rounding_corner_range_day": [
+        114.375,
+        118.125
+      ],
+      "corner_scenarios": 1024
+    },
+    {
+      "dose_mg": "300",
+      "threshold_pct": 90,
+      "nominal_day": 80.0,
+      "rounding_corner_range_day": [
+        78.33333333333333,
+        81.66666666666667
+      ],
+      "corner_scenarios": 1024
+    },
+    {
+      "dose_mg": "600",
+      "threshold_pct": 50,
+      "nominal_day": 201.66666666666666,
+      "rounding_corner_range_day": [
+        200.83333333333334,
+        202.5
+      ],
+      "corner_scenarios": 1024
+    },
+    {
+      "dose_mg": "600",
+      "threshold_pct": 80,
+      "nominal_day": 151.66666666666666,
+      "rounding_corner_range_day": [
+        150.83333333333334,
+        152.5
+      ],
+      "corner_scenarios": 1024
+    },
+    {
+      "dose_mg": "600",
+      "threshold_pct": 90,
+      "nominal_day": 111.42857142857143,
+      "rounding_corner_range_day": [
+        109.28571428571428,
+        113.57142857142857
+      ],
+      "corner_scenarios": 1024
+    }
+  ],
+  "near_threshold_cells": [
+    {
+      "drug": "lepodisiran",
+      "dose_mg": "96",
+      "day": "43",
+      "threshold_pct": 90,
+      "reported_reduction_pct": 90.0
+    },
+    {
+      "drug": "lepodisiran",
+      "dose_mg": "96",
+      "day": "57",
+      "threshold_pct": 90,
+      "reported_reduction_pct": 90.0
+    },
+    {
+      "drug": "lepodisiran",
+      "dose_mg": "304",
+      "day": "197",
+      "threshold_pct": 90,
+      "reported_reduction_pct": 90.0
+    }
+  ]
+}

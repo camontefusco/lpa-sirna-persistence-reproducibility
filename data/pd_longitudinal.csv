@@ -1,0 +1,140 @@
+drug,trial_id,publication,doi,dose_mg,dose_mg_per_kg,molar_dose,time_days,n,baseline_lpa,lpa_absolute,lpa_percent_change,percent_remaining,placebo_adjusted,assay,mean_or_median,error_type,error_value,source_figure_table,page,digitized,digitization_uncertainty,quality_grade,notes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,,,,,-41,59,no,not stated,median,IQR,-47 to -20,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,,,,,-59,41,no,not stated,median,IQR,-66 to -53,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,,,,,-76,24,no,not stated,median,IQR,-76 to -75,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,,,,,-90,10,no,not stated,median,IQR,-94 to -85,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,,,,,-96,4,no,not stated,median,IQR,-98 to -95,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,,,,,-97,3,no,not stated,median,IQR,-98 to -96,Abstract/Table 2,2079,no,,Moderate,Maximum observed median change; not a longitudinal timepoint
+zerlasiran,NCT04606602,JAMA 2022 phase 1,10.1001/jama.2022.5050,30,,,,6,,,-46,54,no,not stated,median,IQR,-64 to -40,Abstract,1679,no,,Moderate,Maximum observed median change over 150 days
+zerlasiran,NCT04606602,JAMA 2022 phase 1,10.1001/jama.2022.5050,100,,,,6,,,-86,14,no,not stated,median,IQR,-92 to -82,Abstract,1679,no,,Moderate,Maximum observed median change over 150 days
+zerlasiran,NCT04606602,JAMA 2022 phase 1,10.1001/jama.2022.5050,300,,,,6,,,-96,4,no,not stated,median,IQR,-98 to -89,Abstract,1679,no,,Moderate,Maximum observed median change over 150 days
+zerlasiran,NCT04606602,JAMA 2022 phase 1,10.1001/jama.2022.5050,600,,,,6,,,-98,2,no,not stated,median,IQR,-98 to -97,Abstract,1679,no,,Moderate,Maximum observed median change over 150 days
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,,5,,,-96,4,no,not stated,median,IQR,-98 to -82,Results,1538,no,,Moderate,Extended single-dose cohort; 365-day follow-up; 30% below baseline at day 365
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,,6,,,-98,2,no,not stated,median,IQR,-98 to -97,Results,1538,no,,Moderate,Extended single-dose cohort; 365-day follow-up; 29% below baseline at day 365
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,337,,,,-94,6.0,no,not stated,median,IQR,-94 to -85,Results,2080,no,,High,Median change at day 337; greater than 90% reduction from day 22 to day 337
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,7,6,285,121,-52,48,no,nmol/L,median,IQR,-62 to -44,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,14,6,285,48,-81,19,no,nmol/L,median,IQR,-88 to -75,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,30,6,285,18,-95,5,no,nmol/L,median,IQR,-97 to -91,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,60,6,285,14,-96,4,no,nmol/L,median,IQR,-98 to -82,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,90,6,285,35,-87,13,no,nmol/L,median,IQR,-96 to -66,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,150,5,285,86,-71,29,no,nmol/L,median,IQR,-87 to -48,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,210,5,285,160,-51,49,no,nmol/L,median,IQR,-73 to -20,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,270,5,285,178,-59,41,no,nmol/L,median,IQR,-60 to -39,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,330,5,285,213,-35,65,no,nmol/L,median,IQR,-63 to -6,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,300,,,365,5,285,236,-30,70,no,nmol/L,median,IQR,-51 to -18,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,7,6,231,115,-48,52,no,nmol/L,median,IQR,-54 to -45,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,14,6,231,42,-78,22,no,nmol/L,median,IQR,-83 to -76,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,30,6,231,10,-95,5,no,nmol/L,median,IQR,-96 to -94,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,60,6,231,6,-98,2,no,nmol/L,median,IQR,-98 to -97,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,90,6,231,17,-95,5,no,nmol/L,median,IQR,-97 to -91,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,150,6,231,49,-81,19,no,nmol/L,median,IQR,-92 to -67,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,210,6,231,135,-45,55,no,nmol/L,median,IQR,-72 to -42,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,270,6,231,148,-46,54,no,nmol/L,median,IQR,-50 to -31,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,330,6,231,144,-35,65,no,nmol/L,median,IQR,-43 to -12,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+zerlasiran,NCT04606602,JAMA 2024 phase 1,10.1001/jama.2024.4504,600,,,365,6,231,155,-29,71,no,nmol/L,median,IQR,-39 to -7,eTable 2,4,no,,High,Attached Supplement 3; extended single-dose cohort
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,2,6,,,14,114.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,4,6,,,11,111.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,8,6,,,-35,65.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,15,6,,,-62,38.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,22,6,,,-79,21.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,29,6,,,-86,14.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,43,6,,,-90,10.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,57,6,,,-90,10.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,71,6,,,-87,13.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,85,6,,,-88,12.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,113,6,,,-87,13.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,141,6,,,-85,15.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,169,6,,,-84,16.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,197,6,,,-78,22.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,225,6,,,-70,30.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,253,6,,,-65,35.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,281,6,,,-59,41.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,309,6,,,-74,26.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,96,,,337,6,,,-58,42.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,2,6,,,9,109.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,4,6,,,-7,93.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,8,6,,,-46,54.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,15,6,,,-79,21.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,22,6,,,-88,12.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,29,6,,,-94,6.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,43,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,57,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,71,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,85,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,113,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,141,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,169,6,,,-93,7.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,197,6,,,-90,10.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,225,6,,,-91,9.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,253,6,,,-89,11.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,281,6,,,-85,15.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,309,6,,,-79,21.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,304,,,337,6,,,-75,25.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,2,6,,,2,102.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,4,6,,,-13,87.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,8,6,,,-59,41.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,15,6,,,-84,16.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,22,6,,,-93,7.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,29,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,43,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,57,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,71,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,85,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,113,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,141,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,169,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,197,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,225,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,253,6,,,-97,3.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=yes
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,281,6,,,-96,4.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,608,,,309,6,,,-95,5.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,2,6,,,-0.1,99.9,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,4,6,,,0.8,100.8,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,8,6,,,-15,85.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,15,6,,,-20,80.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,22,6,,,-16,84.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,29,6,,,-19,81.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,43,6,,,-31,69.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,57,6,,,-35,65.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,71,6,,,-22,78.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,85,6,,,-41,59.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,113,6,,,-27,73.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,141,6,,,-18,82.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,169,6,,,-20,80.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,4,,,197,6,,,-16,84.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,2,6,,,5,105.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,4,6,,,4,104.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,8,6,,,-6,94.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,15,6,,,-35,65.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,22,6,,,-46,54.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,29,6,,,-55,45.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,43,6,,,-59,41.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,57,6,,,-57,43.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,71,6,,,-58,42.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,85,6,,,-52,48.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,113,6,,,-52,48.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,141,6,,,-51,49.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,169,6,,,-45,55.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,197,6,,,-52,48.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,225,6,,,-41,59.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,253,6,,,-42,58.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,12,,,281,6,,,-33,67.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,2,6,,,5,105.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,4,6,,,20,120.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,8,6,,,-12,88.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,15,6,,,-42,58.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,22,6,,,-61,39.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,29,6,,,-69,31.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,43,6,,,-72,28.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,57,6,,,-76,24.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,71,6,,,-70,30.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,85,6,,,-76,24.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,113,6,,,-75,25.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,141,6,,,-68,32.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,169,6,,,-60,40.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,197,6,,,-68,32.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,225,6,,,-54,46.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,253,6,,,-53,47.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,281,6,,,-36,64.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,309,6,,,-33,67.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no
+lepodisiran,NCT04914546,JAMA 2023 phase 1,10.1001/jama.2023.21835,32,,,337,6,,,-27,73.0,no,nmol/L,median,IQR,,eTable 4,20,no,,High,Attached Supplement 3; median percent change; BLQ flag=no

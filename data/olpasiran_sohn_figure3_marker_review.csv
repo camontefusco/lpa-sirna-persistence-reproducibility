@@ -1,0 +1,6 @@
+drug,trial_id,dose_mg,population,time_days,first_pass_y,revised_y,review_status,reason
+olpasiran,NCT04987320,75,Japanese,15,488,486,revised,Green marker centre separated in native-image magnification
+olpasiran,NCT04987320,75,Japanese,29,537,531,revised,Green marker centre separated in native-image magnification
+olpasiran,NCT04987320,75,Japanese,57,554,554,unresolved,Green marker overlaps the purple marker; text reports approximately 95 percent for both
+olpasiran,NCT04987320,75,non-Japanese,15,513,510,revised,Purple marker centre separated in native-image magnification
+olpasiran,NCT04987320,75,non-Japanese,57,554,554,unresolved,Purple marker and error bar overlap nearby green curve

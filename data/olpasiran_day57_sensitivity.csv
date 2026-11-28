@@ -1,0 +1,3 @@
+drug,trial_id,dose_mg,population,time_days,retained_pixel_y,alternate_color_peak_y,retained_auec_day15_225,alternate_auec_day15_225,difference_percent_days,difference_time_averaged_pct_points
+olpasiran,NCT04987320,75,Japanese,57,554,546,18075.8,18026.2,-49.7,-0.24
+olpasiran,NCT04987320,75,non-Japanese,57,554,561,18480.9,18524.4,43.5,0.21

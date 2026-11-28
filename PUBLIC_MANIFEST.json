@@ -1,0 +1,217 @@
+{
+  "files": {
+    "LICENSE-CODE": {
+      "bytes": 1265,
+      "sha256": "9e3d770c581852350bbb91833ccb7b7ee1a650ae02592c4cd10490e66e41800d"
+    },
+    "LICENSE-DATA.md": {
+      "bytes": 1387,
+      "sha256": "f5d88e966f9babd3cb86a15c45d430b82d741bac2dda4dd9591d8cb5e732b795"
+    },
+    "README.md": {
+      "bytes": 2247,
+      "sha256": "329efa98c3eb1971bae7530de8d4ac7f936f1d504229fbf358e2dc750989d07f"
+    },
+    "ai_provenance.md": {
+      "bytes": 1724,
+      "sha256": "1d930071b7981977eb9cdd6230de65e8da73ad9469363385fe05c4975266e1e5"
+    },
+    "data/auec_visit_deletion_scenarios.csv": {
+      "bytes": 24423,
+      "sha256": "e6855a2daca41fc1000fa0c42e0160463a8e2d4654beda4afa5e87d464baa1b7"
+    },
+    "data/auec_window_sensitivity.csv": {
+      "bytes": 5213,
+      "sha256": "78674d70b81505c0ad19da8b02a87713fb14a763710ed7554ff89c1f0ca721df"
+    },
+    "data/cohort_inventory.csv": {
+      "bytes": 1093,
+      "sha256": "152eec0267e7ade6599efe65e49178e272245217f5b47113abea767789f54840"
+    },
+    "data/common_window_auec_day15_225.csv": {
+      "bytes": 1700,
+      "sha256": "294b7d5ad0fd0e5512be09f8b5d3f44115dcb341eaa05ea622a196f530161e11"
+    },
+    "data/lepodisiran_etable4_single_dose.csv": {
+      "bytes": 5388,
+      "sha256": "604424bddcb1573cf9c85a65e22670a6ed059c111b72a0af9fcc87f1086eb12e"
+    },
+    "data/lepodisiran_flagged_visit_audit.csv": {
+      "bytes": 714,
+      "sha256": "0502415006693cc30e2bb3adfb2e411abc6fa76025e70a08462f6bf506cb95dc"
+    },
+    "data/lepodisiran_metrics.csv": {
+      "bytes": 850,
+      "sha256": "e8305200c87d77403bc0d06c1cd28894400e1297e9bdcf076bf783acffd8944e"
+    },
+    "data/median_threshold_shape_sensitivity.csv": {
+      "bytes": 6690,
+      "sha256": "9dd3090f2e077836e2bfb184789493f670f3154a8b56df5b1e854c11728b8f76"
+    },
+    "data/olpasiran_day57_sensitivity.csv": {
+      "bytes": 340,
+      "sha256": "21f0f8b367fed931325964221a3d8943a3f22fd5c54684d6d26196600e85fccb"
+    },
+    "data/olpasiran_public_bounds.csv": {
+      "bytes": 1809,
+      "sha256": "aba1bf6d758b3214ef8c3cbc4a005c9227ddbe03b3ee97860c7965d7b79abebb"
+    },
+    "data/olpasiran_sohn_figure3_color_check.csv": {
+      "bytes": 2591,
+      "sha256": "684447f6f748a7c503e34f26357357da85e2d2487ad68fb51410c31040c4a563"
+    },
+    "data/olpasiran_sohn_figure3_digitized.csv": {
+      "bytes": 2487,
+      "sha256": "41ada5986d853ccd876ed0408ca9a635611c5476e306f2a61fae4dd5a2c08ef2"
+    },
+    "data/olpasiran_sohn_figure3_marker_review.csv": {
+      "bytes": 690,
+      "sha256": "eeb0169126a36cc2909c1d854eedbe162dd58ff2511f2047171343c077dc4321"
+    },
+    "data/olpasiran_sohn_figure3_metrics.csv": {
+      "bytes": 1483,
+      "sha256": "b2a09a1eef7b3a82014f6ab4090050d231b9c2bc8b8351048c8f70652e39c432"
+    },
+    "data/olpasiran_sohn_figure3_pixels.csv": {
+      "bytes": 2248,
+      "sha256": "69bcf9f3e5cee3cc12e34106f0519d6cb923433d8f9d2bcebd41bf6833c13b2a"
+    },
+    "data/pd_censoring_summary.csv": {
+      "bytes": 5285,
+      "sha256": "24b88b242aab36fa9d893eb4ae1e43593e1515958d31b5ca1bc1c89ceee0d807"
+    },
+    "data/pd_longitudinal.csv": {
+      "bytes": 26802,
+      "sha256": "45a71dad740c2047d902193e78c3ddcc66b924285ce9be3b9577620e90146f93"
+    },
+    "data/pd_metrics.csv": {
+      "bytes": 716,
+      "sha256": "02c1e861e24a1f64771dad257c473204d14e7aa2fd05a4693cd1e0e5783efc45"
+    },
+    "data/post_peak_nonmonotonic_visits.csv": {
+      "bytes": 641,
+      "sha256": "50b485d12774b96ff300e95a02e4766b7ed817d8a7353ab5fe1645dd5ffd803b"
+    },
+    "data/recovery_reevaluation.json": {
+      "bytes": 20028,
+      "sha256": "1e82d21935f100671b128d19a0b9452cbc58cb015ec91f4ca09b9cbe8afb6cfd"
+    },
+    "data/recovery_shape_metrics.csv": {
+      "bytes": 4820,
+      "sha256": "565eb2e092e9f1902d41e37858056431e69d66df9f0fb8d2ba0531b13cc4634a"
+    },
+    "data/recovery_shape_points.csv": {
+      "bytes": 38875,
+      "sha256": "36bf5dbf28bc3b5d3a6c8714d22be18625c042a40e34248cfca52d8c3e16fe29"
+    },
+    "data/rounding_precision_check.json": {
+      "bytes": 3379,
+      "sha256": "d54c7f851a1b5700da88d1cf6ec1b420eb65d59f85d0c1a1d3095cbf2f436de4"
+    },
+    "data/zerlasiran_etable2_single_dose.csv": {
+      "bytes": 3012,
+      "sha256": "9f622a2ddb98187873186ff3c5e6b901cb0a8ff0b61f74cba44059b1ac052c55"
+    },
+    "data/zerlasiran_etable3_multiple_dose.csv": {
+      "bytes": 4279,
+      "sha256": "7853f7e421a591c8814fa791ebf0929e2c9c9f587ff657e438e211ea4048a6d2"
+    },
+    "data/zerlasiran_marginal_summary_transitions.csv": {
+      "bytes": 683,
+      "sha256": "61966be373752978c49a0a0e19a5feebc56edea7189369597044586b25513042"
+    },
+    "data/zerlasiran_metrics.csv": {
+      "bytes": 383,
+      "sha256": "34f1d7efe2a18c7b26f4a58da7305bcc4a0c4e41ff1f7e5e35ad89d350f20e4b"
+    },
+    "data/zerlasiran_ordering_deletion_scenarios.csv": {
+      "bytes": 8304,
+      "sha256": "4eaab98b5643ff874b387d6f6ba1e6c8ccfc25b543945370fab4b76d9b1c9380"
+    },
+    "data/zerlasiran_repeat_dose_metrics.csv": {
+      "bytes": 427,
+      "sha256": "68852833d1565c8de92493c300cea564edf466171ac83055006982e8f75c408a"
+    },
+    "data/zerlasiran_threshold_sensitivity.csv": {
+      "bytes": 768,
+      "sha256": "12c211edf1a1a7c708d3c74617687efeb9b60aba527f331b5ae1f15260543b47"
+    },
+    "data_dictionary.md": {
+      "bytes": 2663,
+      "sha256": "8d30b2184d7ca7abfa4c330186330ec7b7090d6e5f7b5200cdf3c4751f87648e"
+    },
+    "requirements-figures.txt": {
+      "bytes": 205,
+      "sha256": "472758beb8237ca1ab180e12ed16b282943ec2274c382ca44e8bcbe076ff888d"
+    },
+    "scripts/calculate_auec_sensitivity.py": {
+      "bytes": 5252,
+      "sha256": "d3b21d5706d630cb527a30973c28caa1c1c1b1bc8efba7208f2e7683fdeff484"
+    },
+    "scripts/calculate_common_window_auec.py": {
+      "bytes": 4345,
+      "sha256": "f7ed7cdeb12c0548e809042267e8e4d972c1e6c2d019e291b553f3f04e028a00"
+    },
+    "scripts/calculate_lepodisiran_metrics.py": {
+      "bytes": 2458,
+      "sha256": "f36ee3112dd5b8b07732ead4e8b977d5d3e92dac9a165bcfdfae40d1fc4ccae1"
+    },
+    "scripts/calculate_olpasiran_day57_sensitivity.py": {
+      "bytes": 2102,
+      "sha256": "90622dbcdec638b48202cf70bec7bb1310d09b126c9e1302ce782caaf7cd19eb"
+    },
+    "scripts/calculate_olpasiran_figure_metrics.py": {
+      "bytes": 3678,
+      "sha256": "f8b534b4c5259ff6b95510efcfb58db71a9b12993347158f1e3f5d7bb3fa1e9c"
+    },
+    "scripts/calculate_pd_censoring_summary.py": {
+      "bytes": 3414,
+      "sha256": "0ac52ca66ae8d3145e8fb5c5ab093b5993f85134a31343910102d3a5c132d655"
+    },
+    "scripts/calculate_pd_metrics.py": {
+      "bytes": 2308,
+      "sha256": "4ae54f377659f49c88c91fcbbd0427253a29d2a45c90645a1d56cffd7f206ebc"
+    },
+    "scripts/calculate_repeat_dose_metrics.py": {
+      "bytes": 1599,
+      "sha256": "9793380c2c93cf0e92dbf3afb507b8b61d2b8966f120c880be3bb5de5f722ca7"
+    },
+    "scripts/calculate_threshold_sensitivity.py": {
+      "bytes": 3413,
+      "sha256": "d2e388f54e0c2503c64a5e58ec6d5a2719a9df8ad03a5674b288806d7dfe0a54"
+    },
+    "scripts/calculate_zerlasiran_metrics.py": {
+      "bytes": 1870,
+      "sha256": "1be8f141a52f45b2869435e33e9c790283265f78db813fbda0385be104247f5a"
+    },
+    "scripts/check_rounding_precision.py": {
+      "bytes": 3321,
+      "sha256": "4270fb7d23b57f7d007ee509a9d3c6befe2dbf047237683b602780b9dd532129"
+    },
+    "scripts/explore_recovery_robustness.py": {
+      "bytes": 9142,
+      "sha256": "2f651075b0c490385165f60950220b9fd45d3b8d777e906672157716069d6d80"
+    },
+    "scripts/reevaluate_recovery_evidence.py": {
+      "bytes": 3658,
+      "sha256": "218c9649bea61e03facdae6b1384f46fec8e29b7462f6c12ef50f3f3eb713651"
+    },
+    "scripts/run_reproducibility_check.py": {
+      "bytes": 3120,
+      "sha256": "a1afc726acea0ac8676f93979e0cc432bc284f1cd5013b51dac72b25eb5f0b05"
+    },
+    "sources_manifest.csv": {
+      "bytes": 2154,
+      "sha256": "7527b937888f4f7bb638c5294ad8a355623266aa3856d11bd8cf60bde34b0165"
+    }
+  },
+  "kind": "curated computational working snapshot",
+  "not_verified": [
+    "independent source extraction",
+    "fresh dependency installation",
+    "publisher permissions",
+    "public access"
+  ],
+  "source_basis_commit": "6ae6fd01bee6a054eb1beabe628253d80886e5ef",
+  "verification": "13 calculation scripts completed; all 30 data files byte-identical after regeneration in disposable extraction"
+}

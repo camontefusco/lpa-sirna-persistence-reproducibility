@@ -1,0 +1,11 @@
+filename,sha256,doi,trial_id,role,quantitative_use,source_location
+showPdf.pdf,76f4fa4ef813937b235b3136abc2f077efee8402570dfa7b2732ce17f717e587,10.1016/j.clinthera.2022.07.008,NCT04987320,full_article,olpasiran mean Figure 3 digitization,PDF page 7 Figure 3
+joi230131supp1_prod_1701196141.28136.pdf,fcb34d0b89250e20f92be1a783316763af805ace4cac2c788f9d26aa7abb3d1d,10.1001/jama.2023.21835,NCT04914546,supplement_1,not used for primary numerical extraction,not applicable
+joi230131supp2_prod_1701196141.28636.pdf,b8b13f8d739396231b67a6a5c4212d06e2b5d4c587d6fd405e038e2a9fcdd48a,10.1001/jama.2023.21835,NCT04914546,supplement_2,not used for primary numerical extraction,not applicable
+joi230131supp3_prod_1701196141.30252.pdf,1c86665781b9f93f40e22ad8697d4e1934ed1828d396feb35c49c057a2945008,10.1001/jama.2023.21835,NCT04914546,supplement_3,lepodisiran median visit table,eTable 4 PDF page 10
+joi240041supp1_prod_1714681228.29106.pdf,d5d2880514ea5795a0d31aa6e223579bd3c1651ea4fa877de8553775c992d079,10.1001/jama.2024.4504,NCT04606602,protocol,contextual study design only,not applicable
+joi240041supp2_prod_1714681228.32329.pdf,6e07aaac701c3cc95bb18f0a0910e4e9f91111d5e34d4e5571be1fd82f440455,10.1001/jama.2024.4504,NCT04606602,statistical_analysis_plan,contextual study design only,not applicable
+joi240041supp3_prod_1714681228.3283.pdf,078023076f434ca27c4954bef4cdffcd06369264202a6e7a4ed519ec522698f7,10.1001/jama.2024.4504,NCT04606602,supplement_3,zerlasiran median visit table,eTable 2 PDF page 4
+41591_2021_1634_MOESM1_ESM.pdf,6e9450a2a47743e751459ef63c60398373e52af6d60274285ec3cbad3ae06b87,10.1038/s41591-021-01634-w,NCT03626662,supplement_1,contextual chemistry and preclinical only,no visit-level human Lp(a) table
+41591_2021_1634_MOESM2_ESM.pdf,d3ff83556643fa0b1eb9c0d99ddef697262df4e9df5afc72473247cd603ada38,10.1038/s41591-021-01634-w,NCT03626662,reporting_summary,contextual reporting only,no visit-level human Lp(a) table
+41591_2021_1634_MOESM3_ESM.pdf,6f4038eaaf67ca2544c8211adf6c4eadd189af2690ac54502c104dd195a1952c,10.1038/s41591-021-01634-w,NCT03626662,alignment_appendix,contextual sequence alignment only,no visit-level human Lp(a) table

@@ -1,0 +1,8 @@
+dose_mg,day,n_enrolled,n_observed_figure3,median_concentration_nmoll,concentration_iqr_low,concentration_iqr_high,median_percent_change,percent_change_iqr_low,percent_change_iqr_high,median_absolute_change_nmoll,supplement_pdf_page,figure_reference
+12,169,6,6,49,39,120,-45,-56,-3,-39,8-10,Primary article Figure 3
+12,197,6,4,41,40,47,-52,-56,-49,-47,8-10,Primary article Figure 3
+32,169,6,5,42,32,77,-60,-71,-58,-79,8-10,Primary article Figure 3
+32,197,6,5,36,35,91,-68,-68,-60,-75,8-10,Primary article Figure 3
+96,281,6,6,44,41,102,-59,-76,-46,-117,8-10,Primary article Figure 3
+96,309,6,5,43,42,74,-74,-75,-61,-115,8-10,Primary article Figure 3
+96,337,6,5,71,48,92,-58,-71,-51,-99,8-10,Primary article Figure 3

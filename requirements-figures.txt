@@ -1,0 +1,5 @@
+# Direct versions observed in the tested Python 3.12 plotting environment.
+# This is not a complete transitive lock or a verified fresh-install environment.
+matplotlib==3.10.6
+numpy==1.26.4
+Pillow==10.4.0

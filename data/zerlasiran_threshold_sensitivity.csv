@@ -1,0 +1,7 @@
+drug,trial_id,dose_mg,summary_statistic,threshold_pct,last_above_day,last_above_reduction_pct,first_below_day,first_below_reduction_pct,bracket_width_days,linear_crossing_day,downward_crossings_count,leave_one_visit_out_min_day,leave_one_visit_out_max_day,leave_one_visit_out_scenarios
+zerlasiran,NCT04606602,300,median,50,270,59.0,330,35.0,60,292.5,1,217.5,299.48,5
+zerlasiran,NCT04606602,300,median,80,90,87.0,150,71.0,60,116.25,1,113.33,117.6,5
+zerlasiran,NCT04606602,300,median,90,60,96.0,90,87.0,30,80.0,1,80.0,81.6,5
+zerlasiran,NCT04606602,600,median,50,150,81.0,210,45.0,60,201.67,1,198.0,256.29,5
+zerlasiran,NCT04606602,600,median,80,150,81.0,210,45.0,60,151.67,1,126.0,153.43,5
+zerlasiran,NCT04606602,600,median,90,90,95.0,150,81.0,60,111.43,1,102.0,111.43,5
