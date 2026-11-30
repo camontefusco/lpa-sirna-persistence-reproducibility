@@ -1,0 +1,365 @@
+{
+  "document_stage": "Requires separately obtained third-party template; not tested in this template-free extraction",
+  "excluded": [
+    "publisher files",
+    "journal template",
+    "street addresses",
+    "session logs",
+    "Git history"
+  ],
+  "files": {
+    "LICENSE-CODE": {
+      "bytes": 1280,
+      "sha256": "63c6d9e3e4aec8dd4831d39920b13c3cc65cc39d1405b405f982d186e95aed66"
+    },
+    "LICENSE-DATA.md": {
+      "bytes": 1561,
+      "sha256": "d8f01ad42563b8ff7ee13a36384f8be5ed051a4df20c0ebc65988abd2074c190"
+    },
+    "README.md": {
+      "bytes": 3258,
+      "sha256": "331544fde2b7a350130615d7daefe9e80306c55023d4bba3dc7ff44e9c89b50b"
+    },
+    "data/auec_visit_deletion_scenarios.csv": {
+      "bytes": 24423,
+      "sha256": "e6855a2daca41fc1000fa0c42e0160463a8e2d4654beda4afa5e87d464baa1b7"
+    },
+    "data/auec_window_sensitivity.csv": {
+      "bytes": 5213,
+      "sha256": "78674d70b81505c0ad19da8b02a87713fb14a763710ed7554ff89c1f0ca721df"
+    },
+    "data/cohort_inventory.csv": {
+      "bytes": 1093,
+      "sha256": "152eec0267e7ade6599efe65e49178e272245217f5b47113abea767789f54840"
+    },
+    "data/common_window_auec_day15_225.csv": {
+      "bytes": 1700,
+      "sha256": "294b7d5ad0fd0e5512be09f8b5d3f44115dcb341eaa05ea622a196f530161e11"
+    },
+    "data/lepodisiran_etable4_single_dose.csv": {
+      "bytes": 5388,
+      "sha256": "604424bddcb1573cf9c85a65e22670a6ed059c111b72a0af9fcc87f1086eb12e"
+    },
+    "data/lepodisiran_flagged_visit_audit.csv": {
+      "bytes": 714,
+      "sha256": "0502415006693cc30e2bb3adfb2e411abc6fa76025e70a08462f6bf506cb95dc"
+    },
+    "data/lepodisiran_metrics.csv": {
+      "bytes": 850,
+      "sha256": "e8305200c87d77403bc0d06c1cd28894400e1297e9bdcf076bf783acffd8944e"
+    },
+    "data/median_threshold_shape_sensitivity.csv": {
+      "bytes": 6690,
+      "sha256": "9dd3090f2e077836e2bfb184789493f670f3154a8b56df5b1e854c11728b8f76"
+    },
+    "data/olpasiran_day57_sensitivity.csv": {
+      "bytes": 340,
+      "sha256": "21f0f8b367fed931325964221a3d8943a3f22fd5c54684d6d26196600e85fccb"
+    },
+    "data/olpasiran_public_bounds.csv": {
+      "bytes": 1809,
+      "sha256": "aba1bf6d758b3214ef8c3cbc4a005c9227ddbe03b3ee97860c7965d7b79abebb"
+    },
+    "data/olpasiran_sohn_figure3_color_check.csv": {
+      "bytes": 2591,
+      "sha256": "684447f6f748a7c503e34f26357357da85e2d2487ad68fb51410c31040c4a563"
+    },
+    "data/olpasiran_sohn_figure3_digitized.csv": {
+      "bytes": 2487,
+      "sha256": "41ada5986d853ccd876ed0408ca9a635611c5476e306f2a61fae4dd5a2c08ef2"
+    },
+    "data/olpasiran_sohn_figure3_marker_review.csv": {
+      "bytes": 690,
+      "sha256": "eeb0169126a36cc2909c1d854eedbe162dd58ff2511f2047171343c077dc4321"
+    },
+    "data/olpasiran_sohn_figure3_metrics.csv": {
+      "bytes": 1483,
+      "sha256": "b2a09a1eef7b3a82014f6ab4090050d231b9c2bc8b8351048c8f70652e39c432"
+    },
+    "data/olpasiran_sohn_figure3_pixels.csv": {
+      "bytes": 2248,
+      "sha256": "69bcf9f3e5cee3cc12e34106f0519d6cb923433d8f9d2bcebd41bf6833c13b2a"
+    },
+    "data/pd_censoring_summary.csv": {
+      "bytes": 5285,
+      "sha256": "24b88b242aab36fa9d893eb4ae1e43593e1515958d31b5ca1bc1c89ceee0d807"
+    },
+    "data/pd_longitudinal.csv": {
+      "bytes": 26802,
+      "sha256": "45a71dad740c2047d902193e78c3ddcc66b924285ce9be3b9577620e90146f93"
+    },
+    "data/pd_metrics.csv": {
+      "bytes": 716,
+      "sha256": "02c1e861e24a1f64771dad257c473204d14e7aa2fd05a4693cd1e0e5783efc45"
+    },
+    "data/post_peak_nonmonotonic_visits.csv": {
+      "bytes": 641,
+      "sha256": "50b485d12774b96ff300e95a02e4766b7ed817d8a7353ab5fe1645dd5ffd803b"
+    },
+    "data/recovery_reevaluation.json": {
+      "bytes": 20028,
+      "sha256": "1e82d21935f100671b128d19a0b9452cbc58cb015ec91f4ca09b9cbe8afb6cfd"
+    },
+    "data/recovery_shape_metrics.csv": {
+      "bytes": 4820,
+      "sha256": "565eb2e092e9f1902d41e37858056431e69d66df9f0fb8d2ba0531b13cc4634a"
+    },
+    "data/recovery_shape_points.csv": {
+      "bytes": 38875,
+      "sha256": "36bf5dbf28bc3b5d3a6c8714d22be18625c042a40e34248cfca52d8c3e16fe29"
+    },
+    "data/rounding_precision_check.json": {
+      "bytes": 3379,
+      "sha256": "d54c7f851a1b5700da88d1cf6ec1b420eb65d59f85d0c1a1d3095cbf2f436de4"
+    },
+    "data/zerlasiran_etable2_single_dose.csv": {
+      "bytes": 3012,
+      "sha256": "9f622a2ddb98187873186ff3c5e6b901cb0a8ff0b61f74cba44059b1ac052c55"
+    },
+    "data/zerlasiran_etable3_multiple_dose.csv": {
+      "bytes": 4279,
+      "sha256": "7853f7e421a591c8814fa791ebf0929e2c9c9f587ff657e438e211ea4048a6d2"
+    },
+    "data/zerlasiran_marginal_summary_transitions.csv": {
+      "bytes": 683,
+      "sha256": "61966be373752978c49a0a0e19a5feebc56edea7189369597044586b25513042"
+    },
+    "data/zerlasiran_metrics.csv": {
+      "bytes": 383,
+      "sha256": "34f1d7efe2a18c7b26f4a58da7305bcc4a0c4e41ff1f7e5e35ad89d350f20e4b"
+    },
+    "data/zerlasiran_ordering_deletion_scenarios.csv": {
+      "bytes": 8304,
+      "sha256": "4eaab98b5643ff874b387d6f6ba1e6c8ccfc25b543945370fab4b76d9b1c9380"
+    },
+    "data/zerlasiran_repeat_dose_metrics.csv": {
+      "bytes": 427,
+      "sha256": "68852833d1565c8de92493c300cea564edf466171ac83055006982e8f75c408a"
+    },
+    "data/zerlasiran_threshold_sensitivity.csv": {
+      "bytes": 768,
+      "sha256": "12c211edf1a1a7c708d3c74617687efeb9b60aba527f331b5ae1f15260543b47"
+    },
+    "data_dictionary.md": {
+      "bytes": 3167,
+      "sha256": "36da5686ded9f4932bc2453aa2a6f14ab8caa4776be45a857cc87a1b624003f8"
+    },
+    "manuscript_draft.md": {
+      "bytes": 69806,
+      "sha256": "b8b0e8e3e248df6128c13e9388da7859cf8213ecb88464494dfaef12d801e467"
+    },
+    "olpasiran_ai_visual_recheck_2026-10-23.md": {
+      "bytes": 3689,
+      "sha256": "91ea4c160b4d4215dc40c620aa18c9b116fc6337f07f5d0b69f216e3d67386b7"
+    },
+    "reproducibility_decisions.md": {
+      "bytes": 11955,
+      "sha256": "93bd8eae710318958050415c0e274d5c57d348a574bc5349d729adf06168f8fc"
+    },
+    "requirements-figures.txt": {
+      "bytes": 205,
+      "sha256": "472758beb8237ca1ab180e12ed16b282943ec2274c382ca44e8bcbe076ff888d"
+    },
+    "requirements-publication-lock.txt": {
+      "bytes": 408,
+      "sha256": "101753ce6a883dbe038bc0b1bf0fc0e5bac094fb526cbbed58a16ee957af74df"
+    },
+    "scripts/audit_manuscript_numbers.py": {
+      "bytes": 10477,
+      "sha256": "58c22bef27299824f1092efc8aa6986ced30f11dcae679cbd018338479c30465"
+    },
+    "scripts/audit_simulation_reference.py": {
+      "bytes": 4937,
+      "sha256": "6ff183008f8672ee3c9e67ea255b52635c333f9c563c26513a3be88fc0e2860c"
+    },
+    "scripts/audit_source_fields_step2.py": {
+      "bytes": 8720,
+      "sha256": "edae12a1f0e8d00e1cce88bfcd73577949a70540c0c960862231448d3542accb"
+    },
+    "scripts/audit_source_tables.py": {
+      "bytes": 5767,
+      "sha256": "f70e682f6572dd73ab4138cbd2045945982c2d35b80c923b4cb4eb0164be7ac0"
+    },
+    "scripts/audit_uncertainty_inputs.py": {
+      "bytes": 1936,
+      "sha256": "925ea2e79c4918666bd7e98a0be5c9f960f371d82d05e32a5a25be42c964668a"
+    },
+    "scripts/build_frontiers_manuscript.py": {
+      "bytes": 23400,
+      "sha256": "07a03747e26cab0c8570abf45a635f5e427c3794444ed1dce886657d3aaf92df"
+    },
+    "scripts/build_manuscript_docx.py": {
+      "bytes": 9352,
+      "sha256": "6483b55b3c734501e9afc8b14a97f22ea24f57f07a8a0dabaae29a2aa30c7531"
+    },
+    "scripts/build_supplementary_docx.py": {
+      "bytes": 6884,
+      "sha256": "201ec9baccbe8bad5f597e5d5468169ffb55fa4db3dfab1b904d5d64a1fbf849"
+    },
+    "scripts/build_supplementary_draft.py": {
+      "bytes": 26051,
+      "sha256": "872e87d5e46958dfd797dfeafe5709b6b50753c9aa76cd0a06d38e9ed7b1640c"
+    },
+    "scripts/build_validation_supplement.py": {
+      "bytes": 4549,
+      "sha256": "cc504fe58d493ea91e855782b75b4ff31cdaacd81700225b5dcd211ca5194812"
+    },
+    "scripts/calculate_auec_sensitivity.py": {
+      "bytes": 5252,
+      "sha256": "d3b21d5706d630cb527a30973c28caa1c1c1b1bc8efba7208f2e7683fdeff484"
+    },
+    "scripts/calculate_common_window_auec.py": {
+      "bytes": 4345,
+      "sha256": "f7ed7cdeb12c0548e809042267e8e4d972c1e6c2d019e291b553f3f04e028a00"
+    },
+    "scripts/calculate_lepodisiran_metrics.py": {
+      "bytes": 2458,
+      "sha256": "f36ee3112dd5b8b07732ead4e8b977d5d3e92dac9a165bcfdfae40d1fc4ccae1"
+    },
+    "scripts/calculate_olpasiran_day57_sensitivity.py": {
+      "bytes": 2102,
+      "sha256": "90622dbcdec638b48202cf70bec7bb1310d09b126c9e1302ce782caaf7cd19eb"
+    },
+    "scripts/calculate_olpasiran_figure_metrics.py": {
+      "bytes": 3678,
+      "sha256": "f8b534b4c5259ff6b95510efcfb58db71a9b12993347158f1e3f5d7bb3fa1e9c"
+    },
+    "scripts/calculate_pd_censoring_summary.py": {
+      "bytes": 3414,
+      "sha256": "0ac52ca66ae8d3145e8fb5c5ab093b5993f85134a31343910102d3a5c132d655"
+    },
+    "scripts/calculate_pd_metrics.py": {
+      "bytes": 2308,
+      "sha256": "4ae54f377659f49c88c91fcbbd0427253a29d2a45c90645a1d56cffd7f206ebc"
+    },
+    "scripts/calculate_repeat_dose_metrics.py": {
+      "bytes": 1599,
+      "sha256": "9793380c2c93cf0e92dbf3afb507b8b61d2b8966f120c880be3bb5de5f722ca7"
+    },
+    "scripts/calculate_threshold_sensitivity.py": {
+      "bytes": 3413,
+      "sha256": "d2e388f54e0c2503c64a5e58ec6d5a2719a9df8ad03a5674b288806d7dfe0a54"
+    },
+    "scripts/calculate_zerlasiran_metrics.py": {
+      "bytes": 1870,
+      "sha256": "1be8f141a52f45b2869435e33e9c790283265f78db813fbda0385be104247f5a"
+    },
+    "scripts/check_olpasiran_pixel_colors.py": {
+      "bytes": 2355,
+      "sha256": "a60d4ac3939117d2b49c8cc0feb809468afcce9b1d842326de0cd38fca7fae2f"
+    },
+    "scripts/check_rounding_precision.py": {
+      "bytes": 3321,
+      "sha256": "4270fb7d23b57f7d007ee509a9d3c6befe2dbf047237683b602780b9dd532129"
+    },
+    "scripts/compare_olpasiran_cap_check.py": {
+      "bytes": 4290,
+      "sha256": "872afcf1f61bd72d3b4e7bdee89b9d7761f8648173ec362503580bead8bb0a12"
+    },
+    "scripts/compare_olpasiran_second_read.py": {
+      "bytes": 10738,
+      "sha256": "499658a3def1e18ded8cf4f0d36c1dbd762672dcb63f567d6d7e2e352e7831a4"
+    },
+    "scripts/explore_recovery_robustness.py": {
+      "bytes": 9142,
+      "sha256": "2f651075b0c490385165f60950220b9fd45d3b8d777e906672157716069d6d80"
+    },
+    "scripts/export_frontiers_figures.py": {
+      "bytes": 2052,
+      "sha256": "92fb1b0763f661030f0c0657f85488b1a1718a56558cf619b0f26cfdbffb201d"
+    },
+    "scripts/extract_olpasiran_cap_midpoints.py": {
+      "bytes": 5058,
+      "sha256": "f3ab8af20eecf7a0cb08a39c04575e372930235a6176f7e1d5a7d8cabe054617"
+    },
+    "scripts/extract_olpasiran_cap_midpoints_v2.py": {
+      "bytes": 4624,
+      "sha256": "9b4b3d1803925d873249960e4dc985a6b28c63ce51367a127ea79aec0166c2fa"
+    },
+    "scripts/plot_decision_tree.py": {
+      "bytes": 4206,
+      "sha256": "b16d2f8fa14978dbdceab949f8d1f171882a8648f6e18f278248c34532f5564d"
+    },
+    "scripts/plot_evidence_composites.py": {
+      "bytes": 9045,
+      "sha256": "989ff59fb0e014b3024ec864fe0a2bcea55fb785149a4f568083446dca7fb4b4"
+    },
+    "scripts/plot_recovery_robustness.py": {
+      "bytes": 4232,
+      "sha256": "d3c0c7290e138bd966252e264c230cd07fd4300bc844b2aa57b6a66cd31d3d00"
+    },
+    "scripts/plot_single_dose_pd.py": {
+      "bytes": 3647,
+      "sha256": "602bb8156909686f7f54df96c81b7e02bad2d47600283e65f19cd168a42609ba"
+    },
+    "scripts/plot_workflow_validation.py": {
+      "bytes": 3199,
+      "sha256": "757772e17c0d298057bc33049af8074b5d72c7975a60a7144fe57e600c92590f"
+    },
+    "scripts/rebuild_publication.py": {
+      "bytes": 5444,
+      "sha256": "84dbbec8fad2649d525665fadaaf9db729e7232fae87c71c371b13807be3d6a7"
+    },
+    "scripts/reevaluate_recovery_evidence.py": {
+      "bytes": 3658,
+      "sha256": "218c9649bea61e03facdae6b1384f46fec8e29b7462f6c12ef50f3f3eb713651"
+    },
+    "scripts/run_reproducibility_check.py": {
+      "bytes": 3120,
+      "sha256": "a1afc726acea0ac8676f93979e0cc432bc284f1cd5013b51dac72b25eb5f0b05"
+    },
+    "scripts/test_step2_source_checks.py": {
+      "bytes": 2786,
+      "sha256": "89585666d4feeddfbdc9e1b164d34cca099f97d432369699d15eae5c158fd639"
+    },
+    "scripts/test_workflow_simulation.py": {
+      "bytes": 1935,
+      "sha256": "c5c5abf5034e32daa164847e73b117adb91e86380730e5dfc24a53fdc7c1526b"
+    },
+    "scripts/validate_data.py": {
+      "bytes": 3697,
+      "sha256": "4da65eab525541ee8b82bb649d7a8296dfafafe2949bba4e8b886f936a74e086"
+    },
+    "scripts/validate_decision_gates.py": {
+      "bytes": 7241,
+      "sha256": "27b5e41170dd474586946c8fd89ddf003c00eebfbe60046d37fac4c33a84fad4"
+    },
+    "scripts/validate_workflow_simulation.py": {
+      "bytes": 17008,
+      "sha256": "1df5a3af9a42efa07399b9b11876e305b4bd17a83891ca1b2932b1f4c0756c48"
+    },
+    "simulation_validation_protocol.md": {
+      "bytes": 4466,
+      "sha256": "42de1dde4cccd086c01d60c152be9a40e8c3ab8cb1e754d994657850e93f9be9"
+    },
+    "source_audit_2026-11-29.md": {
+      "bytes": 2486,
+      "sha256": "4128bcb73cfc07369e508dbd091858517fab77ae835e64b014501a50b84b5399"
+    },
+    "sources_manifest.csv": {
+      "bytes": 2154,
+      "sha256": "7527b937888f4f7bb638c5294ad8a355623266aa3856d11bd8cf60bde34b0165"
+    },
+    "step2_source_audit_2026-11-30.md": {
+      "bytes": 8582,
+      "sha256": "40fdb1c0c1a258e7b442675e5379a48d8fef5890f8844b9fc31c24adad4eea0e"
+    }
+  },
+  "kind": "local curated publication reproduction candidate",
+  "public_upload": false,
+  "tested_stages": [
+    {
+      "exit_code": 0,
+      "stage": "numerical",
+      "stderr": "",
+      "stdout": "calculate_zerlasiran_metrics.py 0\ncalculate_repeat_dose_metrics.py 0\ncalculate_pd_metrics.py 0\ncalculate_lepodisiran_metrics.py 0\ncalculate_olpasiran_figure_metrics.py 0\ncalculate_pd_censoring_summary.py 0\ncalculate_threshold_sensitivity.py 0\ncalculate_common_window_auec.py 0\ncalculate_auec_sensitivity.py 0\ncalculate_olpasiran_day57_sensitivity.py 0\nexplore_recovery_robustness.py 0\nreevaluate_recovery_evidence.py 0\ncheck_rounding_precision.py 0\nvalidate_workflow_simulation.py 0\naudit_simulation_reference.py 0\nvalidate_data.py 0\nvalidate_decision_gates.py 0\naudit_manuscript_numbers.py 0\naudit_uncertainty_inputs.py 0\nPASS numerical; 6 publication output files inventoried\n"
+    },
+    {
+      "exit_code": 0,
+      "stage": "figures",
+      "stderr": "",
+      "stdout": "plot_single_dose_pd.py 0\nplot_decision_tree.py 0\nplot_evidence_composites.py 0\nplot_recovery_robustness.py 0\nexport_frontiers_figures.py 0\nplot_workflow_validation.py 0\nPASS figures; 46 publication output files inventoried\n"
+    }
+  ],
+  "tests": "..ss........\n----------------------------------------------------------------------\nRan 12 tests in 0.006s\n\nOK (skipped=2)\n"
+}
